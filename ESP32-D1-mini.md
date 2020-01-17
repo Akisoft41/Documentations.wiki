@@ -1,5 +1,5 @@
 
-![ESP32-DOIT-DEVKIT-V1-36](images/esp32-d1-mini-kit-Pinout.jpg)
+[![ESP32-DOIT-DEVKIT-V1-36](images/esp32-d1-mini-kit-Pinout.jpg)](https://raw.githubusercontent.com/wiki/Akisoft41/Documentations/images/esp32-d1-mini-kit-Pinout.jpg)
 
 Name     |D1     |pin|type|fonctions |fonction|fonction|fonctions
 ---------|------ |---|----|-------|----------|-------|----------------------------------------------
