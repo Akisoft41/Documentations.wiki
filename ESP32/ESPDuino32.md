@@ -1,6 +1,7 @@
-# ESPDuino32
  
-![ESP32-DOIT-DEVKIT-V1-36](images/ESPDuino32.png)
+![ESPDuino32](images/ESPDuino32.png)
+ 
+![ESPDuino32](ESPDuino-32.jpg)
 
 Name     |ESPDUINO|pin|type|fonctions |fonction|fonction|fonctions
 ---------|--------|---|----|-------|----------|-------|----------------------------------------------
