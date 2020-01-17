@@ -1,0 +1,3 @@
+
+![ESP32-DOIT-DEVKIT-V1-36](images/ESP32-DOIT-DEVKIT-V1-Board-Pinout-36-GPIOs.jpg)
+

@@ -2,5 +2,4 @@
 
 * [ESP32](ESP32)
 
-* [ESP32](https://github.com/Akisoft41/Documentations/wiki/ESP32)
 

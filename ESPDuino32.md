@@ -1,7 +1,7 @@
  
 ![ESPDuino32](images/ESPDuino32.png)
  
-![ESPDuino32](ESPDuino-32.jpg)
+![ESPDuino32](images/ESPDuino-32.jpg)
 
 Name     |ESPDUINO|pin|type|fonctions |fonction|fonction|fonctions
 ---------|--------|---|----|-------|----------|-------|----------------------------------------------
