@@ -1,4 +1,4 @@
-# Cartes de développement bas�s sur ESP32
+# Cartes de développement basés sur ESP32
 * [ESP32-DOIT-DEVKIT-V1 30 pins](ESP32-DOIT-DEVKIT-V1-30.md)
 <a href="ESP32-DOIT-DEVKIT-V1-30.md"><img src="images/ESP32-DOIT-DEVKIT-V1-Board-Pinout-30-GPIOs.png" width="200"></a>
 
