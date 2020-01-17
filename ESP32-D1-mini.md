@@ -1,5 +1,7 @@
 
-[![ESP32-DOIT-DEVKIT-V1-36](images/esp32-d1-mini-kit-Pinout.jpg)](https://raw.githubusercontent.com/wiki/Akisoft41/Documentations/images/esp32-d1-mini-kit-Pinout.jpg)
+<a href="images/ESP32-D1-MINI-1.jpg"><img src="images/ESP32-D1-MINI-1.jpg" width="200"></a>
+<a href="images/ESP32-D1-MINI-2.jpg"><img src="images/ESP32-D1-MINI-2.jpg" width="200"></a>
+<a href="images/esp32-d1-mini-kit-Pinout.jpg"><img src="images/esp32-d1-mini-kit-Pinout.jpg"></a>
 
 Name     |D1     |type|gpio   |UART/SPI  |HS        |JTAG|ADC     |TOUCH |RTC
 ---------|------ |:--:|-------|----------|----------|----|--------|------|---------

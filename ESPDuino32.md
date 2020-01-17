@@ -1,7 +1,6 @@
  
-![ESPDuino32](images/ESPDuino32.png)
- 
-![ESPDuino32](images/ESPduino-32.jpg)
+<a href="images/ESPDuino32.png"><img src="images/ESPDuino32.png" width="200"></a>
+<a href="images/ESPduino-32.jpg"><img src="images/ESPduino-32.jpg" width="200"></a>
 
 Name     |ESPDUINO|type|gpio   |UART/SPI  |HS        |JTAG|ADC     |TOUCH |RTC
 ---------|--------|:--:|-------|----------|----------|----|--------|------|---------
