@@ -23,24 +23,28 @@ ESP32-S0WD|Single core|No embedded flash|Wi-Fi b/g/n + BT/BLE Dual Mode|QFN 5*5
 
 #### Datasheet
 * [ESP32 Series](datasheets/esp32_datasheet_en.pdf):
-Présentation des différentes fonctionnalités et chips : ESP32-D0WD, ESP32-D0WDQ6, ESP32-D2WD, ESP32-S0WD
+Présentation des différentes fonctionnalités.
 
----
+------------------------------------------------------------
+
+
 ## ESP32-WROOM-32
 
-Module avec un ESP32-D0WDQ6 et 4MB SPI flash.
+Module intégrant un chip ESP32 et de la mémoire flash.
 
 
 #### Datasheet
 * [ESP32-WROOM-32](datasheets/esp32-wroom-32_datasheet_en.pdf):
-Caractéristique du module.
-  * Chip ESP32-D0WDQ6 avec 4MB SPI flash.
-* [ESP32-WROOM-32D & ESP32-WROOM-32U](datasheets/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf)\
-  * Chip ESP32-D0WD avec 4MB SPI flash.
+  * Chip ESP32-D0WDQ6
+  * 4MB SPI flash.
+* [ESP32-WROOM-32D & ESP32-WROOM-32U](datasheets/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf)
+  * Chip ESP32-D0WD
+  * 4MB SPI flash.
   * ESP32-WROOM-32D: onboard antenna
   * ESP32-WROOM-32U: U.FL connector
 * [ESP32-WROOM-32SE](datasheets/esp32-wroom-32se_datasheet_en.pdf)
-  * Chip ESP32-D0WD avec 4MB SPI flash.
+  * Chip ESP32-D0WD
+  * 4MB SPI flash.
   * Built-in ATECC608A chip, which acts as a secure storage for device certificates.
 
 #### Modules
@@ -56,9 +60,13 @@ Caractéristique du module.
 * [ESP32-d1-mini](esp32-d1-mini)
 <a href="esp32-d1-mini"><img src="images/ESP32-D1-MINI-1.jpg" width="100"></a>
 
----
+
+------------------------------------------------------------
+
 
 ## ESP32-WROVER
+
+Module intégrant un chip ESP32, de la mémoire flash et de la mémoire PSRAM.
 
 #### Datasheet
 * [ESP32-WROVER](datasheets/esp32-wrover_datasheet_en.pdf)
