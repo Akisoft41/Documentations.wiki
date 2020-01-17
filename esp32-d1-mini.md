@@ -1,4 +1,3 @@
-# ESP32-D1-Mini
 
 ![ESP32-DOIT-DEVKIT-V1-36](images/esp32-d1-mini-kit-Pinout.jpg)
 
