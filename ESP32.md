@@ -57,7 +57,7 @@ ESP32-PICO-D4    |Dual Core  |  LGA 7x7   | 4MB | 240 MHz
 ** Nouvelle version avec ECO V3.\
 *** Nouvelle version single core LX7, 56 pins, sans Bluetooch mais une interface full-speed USB OTG.
 
-Référence: [espressif](https://www.espressif.com/en/products/hardware/socs)
+Référence: [Espressif](https://www.espressif.com/en/products/hardware/socs)
 
 #### Datasheet
 * [ESP32 Series](datasheets/esp32_datasheet_en.pdf):
@@ -72,6 +72,7 @@ Le plus intéressant.
 * [ECO V3](datasheets/ESP32_ECO_V3_User_Guide__EN.pdf):
 Présente les nouveautés de la version V3: correction de bugs hardware.
 
+Toute la documentation d'Espressif: [Documents](https://www.espressif.com/en/support/download/documents)
 
 ------------------------------------------------------------
 
@@ -145,6 +146,14 @@ Référence: [espressif](https://www.espressif.com/en/products/hardware/modules)
 * [ESP32-WROVER](datasheets/esp32-wrover_datasheet_en.pdf)
 * [ESP32-WROVER-B](datasheets/esp32-wrover-b_datasheet_en.pdf)
 
+#### Board
+* [ESP-WROVER-KIT](ESP-WROVER-KIT)
+<a href="ESP32-DevKitC"><img src="images/esp-wrover-kit-v4.1-layout-front.png" width="200"></a>
+<a href="ESP32-DevKitC"><img src="images/esp-wrover-kit-v4.1-layout-back.png" width="200"></a>\
+Module de référence proposé par Espressif: LCD, carte SD et débugger JTAG sont inclus.
+ 
+* [TTGO-ESP32-WROVER-B-T8-V1.8](TTGO-ESP32-WROVER-B-T8-V1.8)
+<a href="ESP32-DevKitC"><img src="images/TTGO-ESP32-WROVER-B-T8-V1-8.jpg" width="200"></a>
 
 
 ------------------------------------------------------------
