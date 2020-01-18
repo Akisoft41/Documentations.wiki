@@ -31,3 +31,7 @@ IO34     |  A3    |I   |GPIO34 |          |          |    |ADC1_CH6|      |RTC_G
 IO35     |  A2    |I   |GPIO35 |          |          |    |ADC1_CH7|      |RTC_GPIO5
 SENSOR_VP|  A4    |I   |GPIO36 |          |          |    |ADC1_CH0|      |RTC_GPIO0
 SENSOR_VN|  A5    |I   |GPIO39 |          |          |    |ADC1_CH3|      |RTC_GPIO3
+
+
+#### Documentation
+* [Schema](datasheets/esp32_devkitc_v4-sch.pdf)

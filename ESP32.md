@@ -1,75 +1,157 @@
-Cartes de développement basés sur ESP32
 
 ## ESP32
 
 ESP32 is a single 2.4 GHz Wi-Fi-and-Bluetooth combo chip.
+<a href="ESP32-D0WD"><img src="images/ESP32-D0WD-s.png"></a>
 
 #### CPU and Memory
 * Xtensa® single-/dual-core 32-bit LX6 microprocessor(s), up to 600 MIPS (200 MIPS for ESP32-S0WD, 400
 MIPS for ESP32-D2WD)
-* Two CPU cores
 * 448 KB ROM
 * 520 KB SRAM
 * 16 KB SRAM in RTC
-* QSPI supports multiple flash/SRAM chips
+* RTC and Low-Power Management
+
+#### Radio
+* Wi-Fi 802.11b/g/n
+* Bluetooth v4.2 BR / EDR and BLE
+
+#### Peripherals and Sensors
+* 34 GPIO (tous ne sont pas disponibles)
+* IOMUX
+* 12-bit SAR ADCs, supports measurements on 18 channels
+* Hall Sensor
+* 2x 8-bit DAC
+* 10x capacitive-sensing GPIOs
+* Ultra-Low-Power Co-processor
+* Ethernet MAC Interface
+* SD/SDIO/MMC Host Controller
+* SDIO/SPI Slave Controller (jamais utilisé)
+* 3x UART
+* 2x I²C
+* 2x I²S (Sound)
+* Infrared Remote Controller
+* Pulse Counter, 8 channels x 4 signals
+* PWM
+* LED PWM, 16 independent channels
+* 3x SPIs
+  * SPI: flash/SRAM chips
+  * HSPI - VSPI: 1/2/4 bits
+* Accelerator for AES, SHA, RSA and ECC
 
 #### Modèles
-Ordering code|Core|Embedded flash|Connection|Package
---|--|--|--|
-ESP32-D0WDQ6|Dual core|No embedded flash|Wi-Fi b/g/n + BT/BLE Dual Mode|QFN 6*6
-ESP32-D0WD|Dual core|No embedded flash|Wi-Fi b/g/n + BT/BLE Dual Mode|QFN 5*5
-ESP32-D2WD|Dual core|16-Mbit embedded flash (40 MHz)|Wi-Fi b/g/n + BT/BLE Dual Mode|QFN 5*5
-ESP32-S0WD|Single core|No embedded flash|Wi-Fi b/g/n + BT/BLE Dual Mode|QFN 5*5
+SoC            |Core       |Package (mm)|Flash
+---------------|-----------|:----------:|:---:
+ESP32-D0WD     |Dual core  |  QFN 5x5   | N/A 
+ESP32-D0WDQ6   |Dual core  |  QFN 6x6   | N/A 
+ESP32-D2WD     |Dual core  |  QFN 5x5   | 2MB 
+ESP32-U4WDH    |Single Core|  QFN 5x5   | 4MB 
+ESP32-S0WD     |Single core|  QFN 5x5   | N/A 
+ESP32-PICO-D4  |Dual Core  |  LGA 7x7   | 5MB 
+**ESP32-PICO-V3  |Dual core  |  LGA 7x7   | 4MB 
+**ESP32-D0WD-V3  |Dual Core  |  QFN 5x5   | N/A 
+**ESP32-D0WDQ6-V3|Dual Core  |  QFN 6x6   | N/A 
+
+** Nouveauté, pas encore de documentation.
+
+Référence: [espressif](https://www.espressif.com/en/products/hardware/socs)
 
 #### Datasheet
 * [ESP32 Series](datasheets/esp32_datasheet_en.pdf):
 Présentation des différentes fonctionnalités.
+* [ESP32 Technical Reference Manual](datasheets/esp32_technical_reference_manual_en.pdf):
+Description détaillée des fonctionnalités.\
+Le plus intéressant.
+
+
 
 ------------------------------------------------------------
 
 
-## ESP32-WROOM-32
+## ESP32-WROOM-32 module
+<a href="ESP32-WROOM-32"><img src="images/esp32-wroom-32-01-2-1_1.png" width="100"></a>
 
 Module intégrant un chip ESP32 et de la mémoire flash.
 
+Module            |Chip Embedded|Flash   |Antenna      
+------------------|-------------|:------:|:-----------:
+ESP32-WROOM-32    |ESP32-D0WDQ6 |4MB     |PCB antenna  
+ESP32-WROOM-32SE  |ESP32-D0WD   |4MB     |IPEX antenna 
+ESP32-WROOM-32D   |ESP32-D0WD   |4,8,16MB|PCB antenna  
+ESP32-WROOM-32U   |ESP32-D0WD   |4,8,16MB|IPEX antenna 
+**ESP32-WROOM-32E |ESP32-D0WD-V3|4,8,16MB|PCB antenna  
+**ESP32-WROOM-32UE|ESP32-D0WD-V3|4,8,16MB|IPEX antenna 
+
+** Nouveauté, pas encore de documentation.
+
+Référence: [espressif](https://www.espressif.com/en/products/hardware/modules)
+
 
 #### Datasheet
-* [ESP32-WROOM-32](datasheets/esp32-wroom-32_datasheet_en.pdf):
-  * Chip ESP32-D0WDQ6
-  * 4MB SPI flash.
+Présentation du module, avec le schéma interne.
+* [ESP32-WROOM-32](datasheets/esp32-wroom-32_datasheet_en.pdf)
 * [ESP32-WROOM-32D & ESP32-WROOM-32U](datasheets/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf)
-  * Chip ESP32-D0WD
-  * 4MB SPI flash.
-  * ESP32-WROOM-32D: onboard antenna
-  * ESP32-WROOM-32U: U.FL connector
 * [ESP32-WROOM-32SE](datasheets/esp32-wroom-32se_datasheet_en.pdf)
-  * Chip ESP32-D0WD
-  * 4MB SPI flash.
-  * Built-in ATECC608A chip, which acts as a secure storage for device certificates.
 
-#### Modules
-* [ESP32-DOIT-DEVKIT-V1 30 pins](ESP32-DOIT-DEVKIT-V1-30)
-<a href="ESP32-DOIT-DEVKIT-V1-30"><img src="images/ESP32-DOIT-DEVKIT-V1-Board-Pinout-30-GPIOs.png" width="200"></a>
+#### Board
+* [ESP32-DevKitC](ESP32-DevKitC)
+<a href="ESP32-DevKitC"><img src="images/esp32-devkitc-functional-overview.jpg" width="200"></a>\
+Module de référence proposé par Espressif.
 
-* [ESP32-DOIT-DEVKIT-V1 36 pins](ESP32-DOIT-DEVKIT-V1-36)
-<a href="ESP32-DOIT-DEVKIT-V1-36"><img src="images/ESP32-DOIT-DEVKIT-V1-Board-Pinout-36-GPIOs.jpg" width="200"></a>
+* [ESP32-DEVKIT](ESP32-DEVKIT)
+<a href="ESP32-DOIT-DEVKIT-V1-30"><img src="images/DOIT-ESP32-Development-Board.jpg" width="200"></a>\
+Il existe beaucoup de boards avec un connecteur à 30 pins.\
+Généralement compatile entre elles au niveau des pins.
 
 * [ESPDuino-32](ESPDuino32)
-<a href="ESPDuino32"><img src="images/ESPDuino32.png" width="100"></a>
+<a href="ESPDuino32"><img src="images/ESPDuino32.png" width="100"></a>\
+Board avec connecteurs compatile Arduino.
 
-* [ESP32-d1-mini](esp32-d1-mini)
-<a href="esp32-d1-mini"><img src="images/ESP32-D1-MINI-1.jpg" width="100"></a>
+* [ESP32-d1-mini](ESP32-D1-mini)
+<a href="esp32-d1-mini"><img src="images/ESP32-D1-MINI-1.jpg" width="100"></a>\
+Board avec connecteurs compatile Wemos D1-mini.
 
 
 ------------------------------------------------------------
 
 
-## ESP32-WROVER
+## ESP32-WROVER module
 
 Module intégrant un chip ESP32, de la mémoire flash et de la mémoire PSRAM.
+
+Module            |Chip Embedded| Flash  | PSRAM  |Antenna      
+------------------|-------------|:------:|:------:|:-----------:
+**ESP32-WROVER-E  |ESP32-D0WD-V3|4,8,16MB|  8MB   |PCB antenna
+**ESP32-WROVER-IE |ESP32-D0WD-V3|4,8,16MB|  8MB   |IPEX antenna
+ESP32-WROVER-B    |ESP32-D0WD   |4,8,16MB|  8MB   |PCB antenna
+ESP32-WROVER-IB   |ESP32-D0WD   |4,8,16MB|  8MB   |IPEX antenna
+ESP32-WROVER      |ESP32-D0WDQ6 |4MB     |  8MB   |PCB antenna
+ESP32-WROVER-I    |ESP32-D0WDQ6 |4MB     |  8MB   |IPEX antenna
+
+** Nouveauté, pas encore de documentation.
+
+Référence: [espressif](https://www.espressif.com/en/products/hardware/modules)
 
 #### Datasheet
 * [ESP32-WROVER](datasheets/esp32-wrover_datasheet_en.pdf)
 * [ESP32-WROVER-B](datasheets/esp32-wrover-b_datasheet_en.pdf)
+
+
+
+------------------------------------------------------------
+
+
+## Outils de dévelopement
+* [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/index.html)\
+Espressif fournit les routines de bas niveau pour tous les périphériques,
+ainsi que l'implémantation de FreeRTOS, permettant d'utiliser les 2 corps du procésseur.\
+Espressif fourni egalement un environnement de développement.
+
+* [Arduino](https://www.arduino.cc/)\
+Le plus connu des environnement de développement supporte aussi les ESP32.
+
+* [PlatformIO](https://platformio.org/)\
+PlatformIO IDE permet de développer (et debuger!) depuis Visual Studio Code.
+
 
 
