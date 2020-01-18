@@ -5,6 +5,7 @@ ESP32 is a single 2.4 GHz Wi-Fi-and-Bluetooth combo chip.
 <a href="ESP32-D0WD"><img src="images/ESP32-D0WD-s.png"></a>
 
 #### CPU and Memory
+* SoCs 48 pins
 * Xtensa® single-/dual-core 32-bit LX6 microprocessor(s), up to 600 MIPS (200 MIPS for ESP32-S0WD, 400
 MIPS for ESP32-D2WD)
 * 448 KB ROM
@@ -40,29 +41,36 @@ MIPS for ESP32-D2WD)
 * Accelerator for AES, SHA, RSA and ECC
 
 #### Modèles
-SoC            |Core       |Package (mm)|Flash
----------------|-----------|:----------:|:---:
-ESP32-D0WD     |Dual core  |  QFN 5x5   | N/A 
-ESP32-D0WDQ6   |Dual core  |  QFN 6x6   | N/A 
-ESP32-D2WD     |Dual core  |  QFN 5x5   | 2MB 
-ESP32-U4WDH    |Single Core|  QFN 5x5   | 4MB 
-ESP32-S0WD     |Single core|  QFN 5x5   | N/A 
-ESP32-PICO-D4  |Dual Core  |  LGA 7x7   | 5MB 
-**ESP32-PICO-V3  |Dual core  |  LGA 7x7   | 4MB 
-**ESP32-D0WD-V3  |Dual Core  |  QFN 5x5   | N/A 
-**ESP32-D0WDQ6-V3|Dual Core  |  QFN 6x6   | N/A 
+SoC              |Core       |Package (mm)|Flash|CPU frequency
+-----------------|-----------|:----------:|:---:|:-----------:
+ESP32-D0WD       |Dual core  |  QFN 5x5   | N/A | 240 MHz
+ESP32-D0WDQ6     |Dual core  |  QFN 6x6   | N/A | 240 MHz
+ESP32-D2WD       |Dual core  |  QFN 5x5   | 2MB | 160 MHz
+ESP32-U4WDH      |Single Core|  QFN 5x5   | 4MB | 
+ESP32-S0WD       |Single core|  QFN 5x5   | N/A | 160 MHz
+ESP32-PICO-D4    |Dual Core  |  LGA 7x7   | 4MB | 240 MHz
+**ESP32-PICO-V3  |Dual core  |  LGA 7x7   | 4MB | 240 MHz
+**ESP32-D0WD-V3  |Dual Core  |  QFN 5x5   | N/A | 240 MHz
+**ESP32-D0WDQ6-V3|Dual Core  |  QFN 6x6   | N/A | 240 MHz
+***ESP32-S2      |Single core|  QFN 7x7   | N/A | 240 MHz
 
-** Nouveauté, pas encore de documentation.
+** Nouvelle version avec ECO V3.\
+*** Nouvelle version single core LX7, 56 pins, sans Bluetooch mais une interface full-speed USB OTG.
 
 Référence: [espressif](https://www.espressif.com/en/products/hardware/socs)
 
 #### Datasheet
 * [ESP32 Series](datasheets/esp32_datasheet_en.pdf):
 Présentation des différentes fonctionnalités.
+* [ESP32-PICO-D4](datasheets/esp32-pico-d4_datasheet_en.pdf):
+Présentation du ESP32-PICO-D4.
+* [ESP32-S2](datasheets/esp32-s2_datasheet_en.pdf):
+Tout nouveau dans la série, la documentation est encore en version beta.
 * [ESP32 Technical Reference Manual](datasheets/esp32_technical_reference_manual_en.pdf):
 Description détaillée des fonctionnalités.\
 Le plus intéressant.
-
+* [ECO V3](datasheets/ESP32_ECO_V3_User_Guide__EN.pdf):
+Présente les nouveautés de la version V3: correction de bugs hardware.
 
 
 ------------------------------------------------------------
@@ -82,7 +90,7 @@ ESP32-WROOM-32U   |ESP32-D0WD   |4,8,16MB|IPEX antenna
 **ESP32-WROOM-32E |ESP32-D0WD-V3|4,8,16MB|PCB antenna  
 **ESP32-WROOM-32UE|ESP32-D0WD-V3|4,8,16MB|IPEX antenna 
 
-** Nouveauté, pas encore de documentation.
+** Nouvelle version avec ECO V3.
 
 Référence: [espressif](https://www.espressif.com/en/products/hardware/modules)
 
@@ -116,19 +124,20 @@ Board avec connecteurs compatile Wemos D1-mini.
 
 
 ## ESP32-WROVER module
+<a href="ESP32-WROOM-32"><img src="images/esp32-wrover.png" width="100"></a>
 
 Module intégrant un chip ESP32, de la mémoire flash et de la mémoire PSRAM.
 
 Module            |Chip Embedded| Flash  | PSRAM  |Antenna      
 ------------------|-------------|:------:|:------:|:-----------:
-**ESP32-WROVER-E  |ESP32-D0WD-V3|4,8,16MB|  8MB   |PCB antenna
-**ESP32-WROVER-IE |ESP32-D0WD-V3|4,8,16MB|  8MB   |IPEX antenna
-ESP32-WROVER-B    |ESP32-D0WD   |4,8,16MB|  8MB   |PCB antenna
-ESP32-WROVER-IB   |ESP32-D0WD   |4,8,16MB|  8MB   |IPEX antenna
 ESP32-WROVER      |ESP32-D0WDQ6 |4MB     |  8MB   |PCB antenna
 ESP32-WROVER-I    |ESP32-D0WDQ6 |4MB     |  8MB   |IPEX antenna
+ESP32-WROVER-B    |ESP32-D0WD   |4,8,16MB|  8MB   |PCB antenna
+ESP32-WROVER-IB   |ESP32-D0WD   |4,8,16MB|  8MB   |IPEX antenna
+**ESP32-WROVER-E  |ESP32-D0WD-V3|4,8,16MB|  8MB   |PCB antenna
+**ESP32-WROVER-IE |ESP32-D0WD-V3|4,8,16MB|  8MB   |IPEX antenna
 
-** Nouveauté, pas encore de documentation.
+** Nouvelle version avec ECO V3.
 
 Référence: [espressif](https://www.espressif.com/en/products/hardware/modules)
 
