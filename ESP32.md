@@ -156,8 +156,9 @@ Référence: [espressif](https://www.espressif.com/en/products/hardware/modules)
 <a href="ESP32-DevKitC"><img src="images/esp-wrover-kit-v4.1-layout-back.png" width="200"></a>\
 Module de référence proposé par Espressif: LCD, carte SD et débugger JTAG sont inclus.
  
-* [TTGO-ESP32-WROVER-B-T8-V1.8](TTGO-ESP32-WROVER-B-T8-V1.8)
-<a href="ESP32-DevKitC"><img src="images/TTGO-ESP32-WROVER-B-T8-V1-8.jpg" width="200"></a>
+* [TTGO-T8-ESP32 V1.1 - V1.3 - V1.7](TTGO-T8-ESP32.md)
+* [TTGO-T8-ESP32-V1.8.md](TTGO-T8-ESP32-V1.8.md)
+<a href="TTGO-T8-ESP32-V1.8.md"><img src="images/TTGO-ESP32-WROVER-B-T8-V1-8.jpg" height="200"></a>
 
 
 ------------------------------------------------------------

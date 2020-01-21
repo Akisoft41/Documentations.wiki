@@ -33,3 +33,7 @@ IO35     |35     |I   |GPIO35 |          |          |    |ADC1_CH7|      |RTC_GP
 SENSOR_VP|VP     |I   |GPIO36 |          |          |    |ADC1_CH0|      |RTC_GPIO0
 SENSOR_VN|VN     |I   |GPIO39 |          |          |    |ADC1_CH3|      |RTC_GPIO3
 
+
+#### Documentation
+* [Schema V1.7](datasheets/ESP-WROVER-KIT_V4_1.pdf)
+* [LilyGO / TTGO-T8-ESP32](https://github.com/LilyGO/TTGO-T8-ESP32)
