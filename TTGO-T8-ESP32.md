@@ -5,5 +5,5 @@
 
 
 #### Documentation
-* [Schema V1.7](datasheets/ESP-WROVER-KIT_V4_1.pdf)
+* [Schema V1.7](datasheets/T8-Schematic.pdf)
 * [LilyGO / TTGO-T8-ESP32](https://github.com/LilyGO/TTGO-T8-ESP32)
