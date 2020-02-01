@@ -1,4 +1,7 @@
  
+"ESPDuino32" se trouve aussi sous "WeMos D1 R32"
+
+
 <a href="images/ESPDuino32.png"><img src="images/ESPDuino32.png" width="200"></a>
 <a href="images/ESPduino-32.jpg"><img src="images/ESPduino-32.jpg" width="200"></a>
 
@@ -34,4 +37,4 @@ SENSOR_VN|  A5    |I   |GPIO39 |          |          |    |ADC1_CH3|      |RTC_G
 
 
 #### Documentation
-* [Schema](datasheets/esp32_devkitc_v4-sch.pdf)
+* [Schema](datasheets/ESPduino-32s.pdf)
