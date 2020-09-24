@@ -14,8 +14,8 @@ IO12     |I/O | HS2      |   5   |21-22 TDI  |          |     |DATA2|     |
 IO13     |I/O | HS2      |   6   |23-24 TCK  |          |     |DATA3|     |
 IO14     |I/O | HS2      |   7   |17-18 TMS  |          |     |CLK  |     |
 IO15     |I/O | HS2      |  27   |19-20 TDO  |          |     |CMD  |     |
-IO16     |I/O | U2RXD    |  23   |           |          |     |     |     |
-IO17     |I/O | U2TXD    |  22   |           |          |     |     |     |
+IO16     |I/O | PSRAM    |  23   |           |          |     |     |     |
+IO17     |I/O | PSRAM    |  22   |           |          |     |     |     |
 IO18     |I/O |          |  20   |           | 14 D2    |     |     |RESET|
 IO19     |I/O |          |  19   |           | 13 D3    |     |     | SCL |
 IO21     |I/O |          |  18   |           |  8 XCLK  |     |CD   | D/C |
@@ -33,6 +33,23 @@ SENSOR_VN|I   |          |  13   |           | 11 D5    |     |     |     |
 3.3V     |    |          |   1   | 1   2     |  1       |     |     |     |
 GND      |    |          |   2   | 7   8     |  2       |     |     |     |
 5V       |    |          |  28   |           |          |     |     |     |
+
+#### Modif
+IO16 and IO17 is used by PSRAM
+* desolder R146 and R147 (0R)
+
+IO21 is used by LCD and SD
+* desolder R167 (0R) for disconnect CD (Card Detect from SD)
+
+Boot button use IO0 and IO2, SD card use IO2
+* desolder R173 (0R) (? and Q9 ?)
+
+If you use SD, LED green and blue is connected with SD
+* unsolder R149 and R151 (0R)
+
+If you don't use RTC XTAL and want to use IO32 and IO33
+* desolder R11 and R23 (0R)
+* solder R12 and R24 (0R)
 
 
 #### Documentation
