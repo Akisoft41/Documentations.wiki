@@ -5,8 +5,8 @@
 Name      |Pin|Type| Function |  |  |  |  |  |  |  |  |  |
 ----------|:-:|:--:|----------|--|--|--|--|--|--|--|--|--|
 GND       |  1|P   |Ground
-3.3V      |  2|P   |Power supply
-EN        |  3|I   |Module-enable | Active high
+3.3V      |  2|P   |Power | supply
+EN        |  3|I   |Module | enable | Active | high
 SENSOR_VP |  4|I   |GPIO36 |ADC1_CH0 |           |          |          |          |       |RTC_GPIO0
 SENSOR_VN |  5|I   |GPIO39 |ADC1_CH3 |           |          |          |          |       |RTC_GPIO3
 IO34      |  6|I   |GPIO34 |ADC1_CH6 |           |          |          |          |       |RTC_GPIO4
