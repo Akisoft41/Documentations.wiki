@@ -1,9 +1,9 @@
 ## ESP32-WROVER module
-<a href="ESP32-WROVER"><img src="images/esp32-wrover.png"></a>
+<a href="images/esp32-wrover.png"><img src="images/esp32-wrover.png"></a>
 
 
 Name      |Pin|Type| Function |  |  |  |  |  |  |  |  |  |
-----------|:-:|:--:|:--------:|--|--|--|--|--|--|--|--|--|
+----------|:-:|:--:|----------|--|--|--|--|--|--|--|--|--|
 GND       |  1|P   |Ground
 3.3V      |  2|P   |Power | supply
 EN        |  3|I   |Module | enable | Active | high
@@ -46,7 +46,7 @@ GND       | 38|P   |Ground
 \* Pins SCK/CLK, SDO/SD0, SDI/SD1, SHD/SD2, SWP/SD3 and SCS/CMD, namely, GPIO6 to GPIO11 are connected to the SPI flash integrated on the module and are not recommended for other uses
 
 Name      |Pin|Type| Function |  |  |  |  |  |  |  |  |  |
-----------|:-:|:--:|:--------:|--|--|--|--|--|--|--|--|--|
+----------|:-:|:--:|----------|--|--|--|--|--|--|--|--|--|
 IO0       | 25|I/O |GPIO0  |ADC2_CH1 |           |          |          |          |TOUCH1 |RTC_GPIO11|EMAC_TX_CLK|CLK_OUT1
 TXD0      | 35|I/O |GPIO1  |         |U0TXD      |          |          |          |       |          |EMAC_RXD2  |CLK_OUT3
 IO2       | 24|I/O |GPIO2  |ADC2_CH2 |           |HSPIWP    |HS2_DATA0 |SD_DATA0  |TOUCH2 |RTC_GPIO12|           |
