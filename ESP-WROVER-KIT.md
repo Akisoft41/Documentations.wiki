@@ -35,21 +35,15 @@ GND      |    |          |   2   | 7   8     |  2       |     |     |     |
 5V       |    |          |  28   |           |          |     |     |     |
 
 #### Modif
-IO16 and IO17 is used by PSRAM
-* desolder R146 and R147 (0R)
-
 IO21 is used by LCD and SD
 * desolder R167 (0R) for disconnect CD (Card Detect from SD)
-
-Boot button use IO0 and IO2, SD card use IO2
-* desolder R173 (0R) (? and Q9 ?)
-
-If you use SD, LED green and blue is connected with SD
-* unsolder R149 and R151 (0R)
 
 If you don't use RTC XTAL and want to use IO32 and IO33
 * desolder R11 and R23 (0R)
 * solder R12 and R24 (0R)
+
+If you use SD, LED green and blue is connected with SD
+* unsolder R149 and R151 (0R)
 
 
 #### Documentation

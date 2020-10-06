@@ -129,7 +129,7 @@ Board avec connecteurs compatile Wemos D1-mini.
 
 
 ## ESP32-WROVER module
-<a href="ESP32-WROOM-32"><img src="images/esp32-wrover.png" width="100"></a>
+<a href="ESP32-WROVER"><img src="images/esp32-wrover.png" width="100"></a>
 
 Module intégrant un chip ESP32, de la mémoire flash et de la mémoire PSRAM.
 
@@ -152,8 +152,8 @@ Référence: [espressif](https://www.espressif.com/en/products/hardware/modules)
 
 #### Board
 * [ESP-WROVER-KIT](ESP-WROVER-KIT)
-<a href="ESP32-DevKitC"><img src="images/esp-wrover-kit-v4.1-layout-front.png" width="200"></a>
-<a href="ESP32-DevKitC"><img src="images/esp-wrover-kit-v4.1-layout-back.png" width="200"></a>\
+<a href="ESP-WROVER-KIT"><img src="images/esp-wrover-kit-v4.1-layout-front.png" width="200"></a>
+<a href="ESP-WROVER-KIT"><img src="images/esp-wrover-kit-v4.1-layout-back.png" width="200"></a>\
 Module de référence proposé par Espressif: LCD, carte SD et débugger JTAG sont inclus.
  
 * [TTGO-T8-ESP32 V1.1 - V1.3 - V1.7](TTGO-T8-ESP32)
