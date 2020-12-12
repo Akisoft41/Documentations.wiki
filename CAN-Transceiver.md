@@ -1,7 +1,8 @@
 
 ## SN65HVD230
-<a href="images/SN65HVD230.jpg"><img src="images/SN65HVD230.jpg" width="100"></a>\
-<a href="images/SN65HVD230b.jpg"><img src="images/SN65HVD230b.jpg" width="100"></a>\
+<a href="images/SN65HVD230.jpg"><img src="images/SN65HVD230.jpg" width="100"></a>
+<a href="images/SN65HVD230b.jpg"><img src="images/SN65HVD230b.jpg" width="100"></a>
+
 [Datasheet](datasheets/sn65hvd230.pdf)
 
 - Operates with a single 3.3 V Supply
@@ -11,8 +12,9 @@
 ------------------------------------------------------------
 
 ## TJA1050
-<a href="images/TJA1050.jpg"><img src="images/TJA1050.jpg" width="100"></a>\
-<a href="images/TJA1050b.jpg"><img src="images/TJA1050b.jpg" width="100"></a>\
+<a href="images/TJA1050.jpg"><img src="images/TJA1050.jpg" width="100"></a>
+<a href="images/TJA1050b.jpg"><img src="images/TJA1050b.jpg" width="100"></a>
+
 [Datasheet](datasheets/TJA1050.pdf)
 
 - Operates with a single 3.3 V Supply
