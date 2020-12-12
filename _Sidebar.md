@@ -6,4 +6,4 @@
 
 ## Modules
 - [CAN-Transceiver](CAN-Transceiver)
-- [D1-mini](D1-mini)
+- [D1-mini-Shields](D1-mini-Shields)
