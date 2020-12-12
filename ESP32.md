@@ -54,7 +54,7 @@ ESP32-PICO-D4    |Dual Core  |  LGA 7x7   | 4MB | 240 MHz
 **ESP32-D0WDQ6-V3|Dual Core  |  QFN 6x6   | N/A | 240 MHz
 ***ESP32-S2      |Single core|  QFN 7x7   | N/A | 240 MHz
 
-** Nouvelle version avec ECO V3.\
+** Nouvelle version avec ECO V3 (corrections hardware), PSRAM plus rapide.\
 *** Nouvelle version single core LX7, 56 pins, sans Bluetooch mais une interface full-speed USB OTG.
 
 Référence: [Espressif](https://www.espressif.com/en/products/hardware/socs)
@@ -75,94 +75,6 @@ Présente les nouveautés de la version V3: correction de bugs hardware.
 Toute la documentation d'Espressif: [Documents](https://www.espressif.com/en/support/download/documents)
 
 ------------------------------------------------------------
-
-
-## ESP32-WROOM-32 module
-<a href="ESP32-WROOM-32"><img src="images/esp32-wroom-32-01-2-1_1.png" width="100"></a>
-
-Module intégrant un chip ESP32 et de la mémoire flash.
-
-Module            |Chip Embedded|Flash   |Antenna      
-------------------|-------------|:------:|:-----------:
-ESP32-WROOM-32    |ESP32-D0WDQ6 |4MB     |PCB antenna  
-ESP32-WROOM-32SE  |ESP32-D0WD   |4MB     |IPEX antenna 
-ESP32-WROOM-32D   |ESP32-D0WD   |4,8,16MB|PCB antenna  
-ESP32-WROOM-32U   |ESP32-D0WD   |4,8,16MB|IPEX antenna 
-**ESP32-WROOM-32E |ESP32-D0WD-V3|4,8,16MB|PCB antenna  
-**ESP32-WROOM-32UE|ESP32-D0WD-V3|4,8,16MB|IPEX antenna 
-
-** Nouvelle version avec ECO V3.
-
-Référence: [espressif](https://www.espressif.com/en/products/hardware/modules)
-
-
-#### Datasheet
-Présentation du module, avec le schéma interne.
-* [ESP32-WROOM-32](datasheets/esp32-wroom-32_datasheet_en.pdf)
-* [ESP32-WROOM-32D & ESP32-WROOM-32U](datasheets/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf)
-* [ESP32-WROOM-32SE](datasheets/esp32-wroom-32se_datasheet_en.pdf)
-
-#### Board
-* [ESP32-DevKitC](ESP32-DevKitC)
-<a href="ESP32-DevKitC"><img src="images/esp32-devkitc-functional-overview.jpg" width="200"></a>\
-Module de référence proposé par Espressif.
-
-* [ESP32-DEVKIT](ESP32-DEVKIT)
-<a href="ESP32-DOIT-DEVKIT-V1-30"><img src="images/DOIT-ESP32-Development-Board.jpg" width="200"></a>\
-Il existe beaucoup de boards avec un connecteur à 30 pins.\
-Généralement compatile entre elles au niveau des pins.
-
-* [ESPDuino-32](ESPDuino32)
-<a href="ESPDuino32"><img src="images/ESPDuino32.png" width="100"></a>\
-Board avec connecteurs compatile Arduino.
-
-* [ESP32-d1-mini](ESP32-D1-mini)
-<a href="esp32-d1-mini"><img src="images/ESP32-D1-MINI-1.jpg" width="100"></a>\
-Board avec connecteurs compatile Wemos D1-mini.
-
-* [TTGO-T-Display](TTGO-T-Display)
-<a href="esp32-d1-mini"><img src="images/TTGO-T-Display.jpg" width="100"></a>\
-Board avec connecteurs compatile Wemos D1-mini.
-
-
-------------------------------------------------------------
-
-
-## ESP32-WROVER module
-<a href="ESP32-WROVER"><img src="images/esp32-wrover.png" width="100"></a>
-
-Module intégrant un chip ESP32, de la mémoire flash et de la mémoire PSRAM.
-
-Module            |Chip Embedded| Flash  | PSRAM  |Antenna      
-------------------|-------------|:------:|:------:|:-----------:
-ESP32-WROVER      |ESP32-D0WDQ6 |4MB     |  8MB   |PCB antenna
-ESP32-WROVER-I    |ESP32-D0WDQ6 |4MB     |  8MB   |IPEX antenna
-ESP32-WROVER-B    |ESP32-D0WD   |4,8,16MB|  8MB   |PCB antenna
-ESP32-WROVER-IB   |ESP32-D0WD   |4,8,16MB|  8MB   |IPEX antenna
-**ESP32-WROVER-E  |ESP32-D0WD-V3|4,8,16MB|  8MB   |PCB antenna
-**ESP32-WROVER-IE |ESP32-D0WD-V3|4,8,16MB|  8MB   |IPEX antenna
-
-** Nouvelle version avec ECO V3.
-
-Référence: [espressif](https://www.espressif.com/en/products/hardware/modules)
-
-#### Datasheet
-* [ESP32-WROVER](datasheets/esp32-wrover_datasheet_en.pdf)
-* [ESP32-WROVER-B](datasheets/esp32-wrover-b_datasheet_en.pdf)
-
-#### Board
-* [ESP-WROVER-KIT](ESP-WROVER-KIT)
-<a href="ESP-WROVER-KIT"><img src="images/esp-wrover-kit-v4.1-layout-front.png" width="200"></a>
-<a href="ESP-WROVER-KIT"><img src="images/esp-wrover-kit-v4.1-layout-back.png" width="200"></a>\
-Module de référence proposé par Espressif: LCD, carte SD et débugger JTAG sont inclus.
- 
-* [TTGO-T8-ESP32 V1.1 - V1.3 - V1.7](TTGO-T8-ESP32)
-* [TTGO-T8-ESP32-V1.8.md](TTGO-T8-ESP32-V1-8)
-<a href="TTGO-T8-ESP32-V1.8.md"><img src="images/TTGO-ESP32-WROVER-B-T8-V1-8.jpg" height="200"></a>
-
-
-------------------------------------------------------------
-
 
 ## Outils de dévelopement
 * [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/index.html)\

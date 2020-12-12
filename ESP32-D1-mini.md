@@ -32,3 +32,6 @@ IO34     |IO34   |I   |GPIO34 |          |          |    |ADC1_CH6|      |RTC_GP
 IO35     |IO35   |I   |GPIO35 |          |          |    |ADC1_CH7|      |RTC_GPIO5
 SENSOR_VP|A0/SVP |I   |GPIO36 |          |          |    |ADC1_CH0|      |RTC_GPIO0
 SENSOR_VN|SVN    |I   |GPIO39 |          |          |    |ADC1_CH3|      |RTC_GPIO3
+
+Note: GPIO6 à GPIO11 sont utilisés pour la FLASH, ne pas utiliser.
+
